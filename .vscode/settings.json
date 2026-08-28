@@ -1,0 +1,18 @@
+{
+  "idf.currentSetup": "/Users/patriciobulic/.espressif/v6.1-beta1/esp-idf",
+  "idf.port": "/dev/tty.usbmodem1101",
+  "idf.flashType": "UART",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "/Users/patriciobulic/.espressif/tools/openocd-esp32/v0.10.0-esp32-20190708/openocd-esp32/share/openocd/scripts",
+    "OPENOCD_USB_ADAPTER_LOCATION": "1-1"
+  },
+  "clangd.path": "/Users/patriciobulic/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/Users/patriciobulic/ESP32-Projekti/FRI-ESP32-C3-MINI/build"
+  ]
+}
